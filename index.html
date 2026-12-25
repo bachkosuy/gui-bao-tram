@@ -260,6 +260,11 @@ body.view #intro{background:radial-gradient(ellipse at center,#fff7edf5,#ffd3def
 #rows input{padding-inline:8px}
 }
 
+
+#memories .paperGrid h2,#memories #albumLead{overflow-wrap:anywhere;text-wrap:balance}
+#memories #albumLead{white-space:pre-line}
+#memories #albumLead:empty{display:none}
+
 </style>
 <body class="view">
 
@@ -456,20 +461,24 @@ function pinTree(offset=0){
   if(offset)animate(img,[{opacity:0,transform:'rotateY(95deg)'},{opacity:1,transform:'none'}],450,60*i)
  }
 }
-function groupPhotos(){
- reader=snapshots();groups=[];
+function layoutFor(reader){
+ const groups=[];
  for(let start=0;start<reader.length;){let left=reader.length-start,n=left===4?2:Math.min(3,left);groups.push({start,n});start+=n}
+ return groups
 }
+function groupPhotos(){reader=snapshots();groups=layoutFor(reader)}
 function findGroup(i){return Math.max(0,groups.findIndex(g=>i>=g.start&&i<g.start+g.n))}
 const themes=['diary','tickets','postcard','fairy','instants','cocoa','tickets','fairy'];
 const titles=['Một tối đi dạo','Nếu được chọn…','Tớ tò mò một chút','Một bất ngờ nhỏ','Đi trốn một chiều','Góc nhỏ ấm áp','Tháng Mười Hai','Một điều gửi cậu'];
+function defaultLead(i){return data.photos.length?'Chạm vào ảnh để đọc lời nhắn của tớ.':['Tớ muốn rủ cậu đi ngắm đèn, rồi ghé đâu đó ăn chút gì ngon.','Cậu sẽ mang máy ảnh đến một nơi thật xa hay ghé tiệm sách gần nhà?','Nếu có tuyết rơi, cậu muốn nghe bài gì?','Có một bạn nhỏ cũng muốn chúc cậu Giáng sinh vui vẻ.'][i]||''}
 function album(index=0,dir=1){
  groupPhotos();spreadIndex=Math.max(0,Math.min(index,groups.length-1));
  const {start,n}=groups[spreadIndex],theme=themes[spreadIndex],page=$('memories'),c=$('collage'),paper=page.querySelector('.paperGrid');
  page.dataset.theme=theme;page.scrollTop=0;
  c.replaceChildren();c.dataset.count=n;
- paper.querySelector('h2').textContent=titles[spreadIndex];
- $('albumLead').textContent=data.photos.length?'Chạm vào ảnh để đọc lời nhắn của tớ.':['Tớ muốn rủ cậu đi ngắm đèn, rồi ghé đâu đó ăn chút gì ngon.','Cậu sẽ mang máy ảnh đến một nơi thật xa hay ghé tiệm sách gần nhà?','Nếu có tuyết rơi, cậu muốn nghe bài gì?','Có một bạn nhỏ cũng muốn chúc cậu Giáng sinh vui vẻ.'][spreadIndex]||'';
+ const copy=data.spreads?.[spreadIndex];
+ paper.querySelector('h2').textContent=copy?.title||titles[spreadIndex];
+ $('albumLead').textContent=copy?.lead??defaultLead(spreadIndex);
  $('pageCount').textContent=(spreadIndex+1)+' / '+groups.length;
  $('pageCount').hidden=groups.length===1;
  $('previous').hidden=spreadIndex===0;
@@ -575,7 +584,7 @@ let shots=snapshots(),closing=shots.length<=3?shots:[shots[0],shots[Math.floor(s
 $('lastName').textContent=data.name+' ♡';$('lastLine').textContent=data.end;$('string').replaceChildren(...closing.map((p,i)=>photo(p,i,true)));
 animate($('lastPage').querySelector('h2'),[{opacity:0,transform:'scale(.5)'},{opacity:1,transform:'none'}],950,320);bursts()
 }
-function show(m,i){
+function show(m,i,startPage){
 clearTimeout(waitTimer);$('story').classList.remove('counting');lineUp.replaceChildren();
 if(i!==undefined)pauseStory();
 
@@ -589,7 +598,7 @@ const page=pages[m];page.scrollTop=0;
 if(was&&from!==m&&!reduced)transition(from,m);
 else if(!was)animate(book,[{clipPath:'circle(0% at 50% 83%)'},{clipPath:'circle(135% at 50% 83%)'}],720);
 page.style.pointerEvents='auto';
-if(m===0){groupPhotos();album(i!==undefined?findGroup(i):was&&from===1?groups.length-1:0);if(i!==undefined)zoom(i)}
+if(m===0){groupPhotos();album(startPage??(i!==undefined?findGroup(i):was&&from===1?groups.length-1:0));if(i!==undefined)zoom(i)}
 if(m===1)wish(0);
 if(m===2)letter();
 if(m===3)finale();cue();
