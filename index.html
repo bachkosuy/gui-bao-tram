@@ -186,6 +186,80 @@ body.view #intro{background:radial-gradient(ellipse at center,#fff7edf5,#ffd3def
 }
 @media(max-height:640px){#intro .postmark,#intro .threads{display:none}}
 
+#pageCount{font:italic 18px Georgia;color:inherit;opacity:.85;padding:2px 8px}
+#memories .paperGrid{width:min(99%,1000px);padding-inline:clamp(22px,5vw,58px)}
+#memories #collage{gap:14px 1.5%;width:100%}
+#memories #collage .photo{width:32%;margin:0}
+#memories #collage[data-count="1"] .photo{width:min(80%,385px)}
+#memories #collage[data-count="2"] .photo{width:44%}
+#memories #collage .photo img{height:auto;aspect-ratio:1;max-height:44dvh}
+#memories #collage .photo span{padding-inline:3px}
+#memories:not([data-theme=diary]) .paperGrid:before,#memories:not([data-theme=diary]) .paperGrid:after,#memories:not([data-theme=diary]) .bow{display:none}
+#memories:is([data-theme=reel],[data-theme=fairy],[data-theme=instants]) .paperGrid{background:none;box-shadow:none;padding-inline:0;color:#ffe6c7}
+#memories:is([data-theme=reel],[data-theme=fairy],[data-theme=instants]) :is(h2,#albumLead){color:inherit}
+#memories[data-theme=reel]{background:radial-gradient(ellipse at top,#784449,#321f29 48%,#140f1a);color:#ffdbad}
+#memories[data-theme=reel] #collage{position:relative;background:#161215;padding:30px 14px;box-shadow:0 14px 35px #0a05097a;transform:rotate(-2deg);border-radius:5px}
+#memories[data-theme=reel] #collage:before,#memories[data-theme=reel] #collage:after{content:"";position:absolute;left:1%;width:98%;height:10px;background:repeating-linear-gradient(90deg,#fff1d3 0 13px,transparent 13px 24px);top:9px}
+#memories[data-theme=reel] #collage:after{top:auto;bottom:9px}
+#memories[data-theme=reel] #collage .photo{padding:0;color:#ffdfa8;transform:none;translate:none;box-shadow:none;background:none}
+#memories[data-theme=reel] .photo:before{content:attr(data-frame);background:none;position:absolute;width:auto;height:auto;top:7px;left:8px;transform:none;animation:none;color:#fff;font:15px monospace;text-shadow:0 1px 4px black}
+#memories[data-theme=reel] .photo img{border-radius:4px}
+#memories[data-theme=postcard]{background:repeating-linear-gradient(45deg,#c8e1df44 0 14px,transparent 14px 28px),#8bb7b3}
+#memories[data-theme=postcard] .paperGrid{background:linear-gradient(#fff6de,#fff8e8) padding-box,repeating-linear-gradient(-45deg,#a3474b 0 14px,#fff1d1 14px 24px,#457171 24px 38px,#fff1d1 38px 48px) border-box;border:10px solid transparent;transform:rotate(1deg)}
+#memories[data-theme=postcard] #collage[data-count="3"]{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:10px}
+#memories[data-theme=postcard] #collage .photo{width:100%;transform:none;translate:none;display:grid;grid-template-columns:40% minmax(0,1fr);padding:7px;box-shadow:none;background:transparent}
+#memories[data-theme=postcard] #collage .photo:before{display:none}
+#memories[data-theme=postcard] #collage .photo:first-child{grid-row:span 2;display:block;transform:rotate(-3deg);background:#fffcf4;box-shadow:1px 3px 12px #81443a45}
+#memories[data-theme=postcard] #collage .photo:first-child img{aspect-ratio:1.2}
+#memories[data-theme=postcard] #collage .photo:not(:first-child) img{border:4px solid white;outline:2px dashed #978770}
+#memories[data-theme=postcard] #collage .photo span{white-space:normal;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;margin-left:8px}
+#memories[data-theme=postcard] #collage[data-count="2"] .photo{display:block;width:45%}
+#memories[data-theme=fairy]{background:radial-gradient(ellipse at 50% 120%,#9c5568,#362542 68%,#191831)}
+#memories[data-theme=fairy] #collage{position:relative;margin-top:68px}
+#memories[data-theme=fairy] #collage:before{content:"";position:absolute;inset:-68px -22vw auto;height:64px;border-bottom:3px solid #ebbb83;border-radius:50%;box-shadow:0 5px 7px -5px #ffd870}
+#memories[data-theme=fairy] #collage .photo{transform-origin:top center;animation:swingPrint 4.7s ease-in-out infinite alternate;animation-delay:calc(var(--delay) * -3)}
+#memories[data-theme=fairy] #collage .photo:before{top:-20px;left:48%;width:12px;height:36px;background:linear-gradient(90deg,#c58653,#fce2a2,#b06a44);animation:none}
+#memories[data-theme=fairy] #collage .photo:after{content:"";position:absolute;top:-31px;left:15%;width:13px;height:16px;background:#fffcd9;box-shadow:0 0 14px 5px #ffcf70,0 0 34px 13px #feb76080;border-radius:50%}
+@keyframes swingPrint{from{rotate:-3deg}to{rotate:4deg}}
+#memories[data-theme=instants]{background:radial-gradient(circle,#9a3958,#351128)}
+#memories[data-theme=instants] #collage .photo{background:#fce3d2;transform:rotate(var(--turn)) translateY(12px);border-radius:2px 2px 24px 24px}
+#memories[data-theme=instants] .photo img{border-radius:50% 50% 3px 3px}
+#memories[data-theme=instants] .photo:before{content:"♥";font:30px Georgia;color:#b42145;background:none;box-shadow:none;top:-20px}
+#memories[data-theme=cocoa]{background:repeating-linear-gradient(90deg,#7a352b30 0 16px,transparent 16px 36px),repeating-linear-gradient(0deg,#7a352b30 0 16px,transparent 16px 36px),#dea784}
+#memories[data-theme=cocoa] .paperGrid{background:#f7e5cd;box-shadow:0 10px 35px #47181850;outline:1px dashed #b28164;outline-offset:-10px}
+#rows .row{gap:6px}#rows .sort{display:grid;gap:4px}#rows .sort button{padding:2px 8px;height:30px;line-height:1}
+#rows .sort button:disabled{opacity:.24;cursor:default}
+#rows .thumb{cursor:zoom-in}
+#sample{display:inline-block;font-size:14px;font-weight:600;color:#98365d;margin:10px 0}
+#photoProgress{font-size:13px;margin-bottom:5px}
+#caption{padding-bottom:0}
+@media(max-width:630px){
+#memories .paperGrid{max-width:440px;padding:22px 14px 26px 20px}
+#memories #collage{justify-content:center;gap:14px 2%;margin-top:20px}
+#memories #collage .photo{width:46%}
+#memories #collage[data-count="3"] .photo:last-child{width:52%}
+#memories #collage .photo img{max-height:23dvh}
+#memories #collage .photo span{font-size:18px}
+#memories .paperGrid h2{font-size:clamp(29px,8.3vw,42px)}
+#memories #albumLead{font-size:17px;margin:0 8px}
+#memories[data-theme=postcard] #collage[data-count="3"]{grid-template-columns:1fr}
+#memories[data-theme=postcard] #collage[data-count="3"] .photo{width:100%;grid-template-columns:30% minmax(0,1fr);padding:3px 8px}
+#memories[data-theme=postcard] #collage[data-count="3"] .photo:first-child{width:85%;margin:auto;grid-row:auto}
+#memories[data-theme=postcard] #collage[data-count="3"] .photo:first-child img{max-height:22dvh}
+#memories[data-theme=postcard] #collage[data-count="3"] .photo:not(:first-child) img{max-height:11vh}
+#memories[data-theme=reel] #collage{flex-direction:column;padding:14px 24px;gap:8px;width:95%;max-width:394px}
+#memories[data-theme=reel] #collage .photo,#memories[data-theme=reel] #collage .photo:last-child{width:98%;display:grid;grid-template-columns:53% minmax(0,1fr);align-items:center}
+#memories[data-theme=reel] #collage .photo img{max-height:18dvh}
+#memories[data-theme=reel] #collage .photo span{white-space:normal;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical}
+#memories[data-theme=reel] #collage:before,#memories[data-theme=reel] #collage:after{inset:2% auto 2% 6px;width:9px;height:auto;background:repeating-linear-gradient(0deg,#ffe6c9 0 10px,transparent 10px 20px)}
+#memories[data-theme=reel] #collage:after{left:auto;right:6px}
+#memories[data-theme=fairy] #collage{margin-top:48px;gap:34px 3%}
+#memories[data-theme=fairy] #collage .photo:last-child{margin-top:12px}
+#memories[data-theme=fairy] #collage[data-count="3"] .photo:last-child:after{left:-48%;top:-12px;width:195%;height:2px;box-shadow:none;z-index:-1;border-radius:0}
+#rows .thumb{width:58px;height:58px}
+#rows input{padding-inline:8px}
+}
+
 </style>
 <body class="view">
 
@@ -205,7 +279,7 @@ body.view #intro{background:radial-gradient(ellipse at center,#fff7edf5,#ffd3def
 <dialog id="message" aria-label="Lưu bút Giáng sinh">
 <div class="tools"><button id="home">Cây thông</button><div id="storyBar"><button id="auto">Tự chạy</button><button id="tune" hidden>Nhạc</button></div></div>
 <section class="spread" id="memories" hidden>
-<div class="paperGrid">
+<div class="paperGrid"><div id="pageCount"></div>
 <div class="bow"></div><h2>Chuyện đôi mình</h2>
 <p id="albumLead">Chạm vào một tấm ảnh để đọc lời nhắn của tớ.</p>
 <div id="collage"></div>
@@ -226,7 +300,7 @@ body.view #intro{background:radial-gradient(ellipse at center,#fff7edf5,#ffd3def
 <div class="stars"></div><div id="lastPage"><div id="string"></div><h2>Merry Christmas</h2><div id="lastName"></div><p id="lastLine"></p><div class="bow"></div></div>
 </section>
 <div id="actions"><button id="previous">Trang trước</button><button id="skip">Đọc ngay</button><button id="finish" class="main">Xem điều ước</button></div>
-<div id="lightbox" hidden><div id="print"><img id="picture" alt="Kỷ niệm của hai đứa"><p id="caption"></p></div><div class=row><button id="prev" aria-label="Ảnh trước">‹</button><button id="allPics">Xem cả trang</button><button id="next" aria-label="Ảnh sau">›</button></div></div>
+<div id="lightbox" hidden><div id="print"><img id="picture" alt="Kỷ niệm của hai đứa"><div id="photoProgress"></div><p id="caption"></p></div><div class=row><button id="prev" aria-label="Ảnh trước">‹</button><button id="allPics">Xem cả trang</button><button id="next" aria-label="Ảnh sau">›</button></div></div>
 <div id="sequence" aria-hidden="true"></div></dialog>
 <script src="./confetti.min.js"></script>
 <script src="./three.min.js"></script><script>
@@ -242,7 +316,7 @@ let data={name:'cậu',from:'Tớ',text:'',photos:[],wishes:[],end:''},sound=new
 sound.loop=true;sound.volume=.38;
 function update(){
 $('dear').textContent='Gửi '+data.name+' ♡';$('hello').textContent='Gửi '+data.name+',';
-$('pics').replaceChildren();data.photos.forEach(({src,cap},i)=>{let b=document.createElement('button'),img=new Image();img.src=src;img.alt=cap||'Kỷ niệm '+(i+1);b.append(img);b.onclick=()=>show(0,i);$('pics').append(b)});
+pinTree();
 $('music').hidden=!data.music;if(data.music&&sound.src!==data.music)sound.src=data.music;
 }
 $('music').onclick=async()=>{if(sound.paused){try{await sound.play()}catch{$('music').textContent='Lỗi nhạc'}}else sound.pause()};
@@ -263,7 +337,7 @@ const key=await subtle.importKey('jwk',{k,kty:'oct',alg:'A256GCM'},'AES-GCM',fal
 const buf=await res.arrayBuffer(),v=JSON.parse(new TextDecoder().decode(await subtle.decrypt({name:'AES-GCM',iv:buf.slice(0,12)},key,buf.slice(12))));
 data=Array.isArray(v)?{name:v[0]||'cậu',text:v[1],from:v[2],photos:v[3].map(src=>({src,cap:''})),wishes:['Chúc cậu một Giáng sinh thật an lành!'],end:'Giáng sinh an lành ♡'}:v;
 if(!data.photos.every(p=>/^data:image\/jpeg;base64,/.test(p.src))||data.music&&!/^data:audio\/(mpeg|mp4|wav|x-wav);base64,/.test(data.music))throw Error();
-update();$('begin').disabled=false;$('begin').textContent='Mở quà nào'
+if(!data.photos.length||data.mix)await loadArt();update();$('begin').disabled=false;$('begin').textContent='Mở quà nào'
 }catch{$('hello').textContent='Chưa mở được thiệp';$('intro').querySelector('p').textContent='Cậu kiểm tra lại mạng và đường link đầy đủ nhé.';$('begin').textContent='Thử lại';$('begin').disabled=false;$('begin').onclick=()=>location.reload()}
 }
 
@@ -314,10 +388,10 @@ function pauseStory(){
 function cue(){
  clearTimeout(autoTimer);auto.classList.remove('running');auto.hidden=mode===3||reduced;
  if(!autoPlay||reduced||mode===3){auto.textContent='Tự chạy';return}
- const ms=mode===0?Math.min(27000,8000+reader.length*1500):mode===1?Math.max(5400,2400+data.wishes[wi].length*80):Math.max(11000,4800+data.text.length*85);
+ const ms=mode===0?(6500+groups[spreadIndex].n*850):mode===1?Math.max(5400,2400+data.wishes[wi].length*80):Math.max(11000,4800+data.text.length*85);
  auto.textContent='Tạm dừng';auto.style.setProperty('--pace',ms+'ms');void auto.offsetWidth;auto.classList.add('running');
  autoTimer=setTimeout(()=>{if(!book.open||document.hidden||!$('lightbox').hidden){pauseStory();return}
- if(mode===1&&wi<data.wishes.length-1){wish(wi+1);cue()}else show(mode+1)},ms)
+ if(mode===0&&advance(1))return;if(mode===1&&wi<data.wishes.length-1){wish(wi+1);cue()}else show(mode+1)},ms)
 }
 auto.onclick=()=>{if(autoPlay)pauseStory();else{autoPlay=true;cue()}};
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pauseStory()});
@@ -340,18 +414,97 @@ function drawing(n){
  return {src:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" width="720" height="540"><rect width="360" height="270" fill="'+['#ecacb7','#463867','#90b5b6'][n]+'"/>'+snow+art+'</svg>'),cap:['Hai cốc ca cao','Một tối tháng Mười Hai','Tớ và cậu'][n]}
 }
 const illustrated=[0,1,2].map(drawing);
-function snapshots(){return data.photos.length?data.photos:illustrated}
+let spreadIndex=0,groups=[],collection=null,treeStart=0;
+let artPromise;
+function loadArt(){
+ if(artPromise)return artPromise;
+ artPromise=(async()=>{
+ const art=new Image();art.crossOrigin='anonymous';
+ art.src=location.hostname==='bachkosuy.github.io'?'./winter.png':'https://bachkosuy.github.io/gui-bao-tram/winter.png';
+ await art.decode();
+ const captions=['Rủ cậu đi ngắm đèn','Hai cốc ca cao','Tay cậu ấm ghê','Cười thêm một chút nhé','Chuyến tàu mùa đông','Cứ tựa vào vai tớ','Thêm một người bạn','Cả mùa đông bé xíu','Nắm tay tớ thật chặt','Để dành chỗ cho mèo','Một bí mật gói nơ','Điều ước của tớ'];
+ const tile=document.createElement('canvas');tile.width=tile.height=354;let g=tile.getContext('2d');
+ collection=captions.map((cap,i)=>{g.drawImage(art,Math.round(i%4*art.naturalWidth/4)+4,Math.round(Math.floor(i/4)*art.naturalHeight/3)+4,art.naturalWidth/4-8,art.naturalHeight/3-8,0,0,354,354);return {src:tile.toDataURL('image/jpeg',.94),cap}});
+ return collection
+ })().catch(()=>illustrated);
+ return artPromise
+}
+function snapshots(){
+ const real=data.photos;
+ if(!real.length)return collection||illustrated;
+ if(!data.mix||!collection||real.length>=24)return real;
+ const n=Math.min(24,real.length+collection.length),all=[];
+ let pos=0,k=0;
+ for(let j=0;j<n;j++){
+   if(pos<real.length&&j===Math.round(pos*(n-1)/Math.max(1,real.length-1)))all.push(real[pos++]);
+   else all.push(collection[k++])
+ }
+ return all
+}
+async function openDemo(){
+ $('begin').disabled=true;$('begin').textContent='Đang mở album…';
+ await loadArt();
+ data={name:'cậu',from:'Tớ',photos:[],text:'Có những ngày tớ chỉ muốn đi một vòng thật xa với cậu. Cũng có những hôm, ngồi cạnh nhau bên hai cốc ca cao là đủ.\n\nMùa đông này, cậu chọn điểm đến nhé. Tớ chọn người đi cùng rồi. ♡',wishes:['Mong năm sau mình vẫn rủ nhau đi ngắm đèn.','Mong có một chuyến tàu đưa hai đứa đến nơi có tuyết.','Và mong lúc quay lại, tớ vẫn thấy cậu cười.'],end:'Giáng sinh ấm áp nhé, cậu. Hẹn cậu ở buổi đi chơi tiếp theo!'};
+ update();$('begin').disabled=false;$('begin').textContent='Mở quà nào'
+}
+function pinTree(offset=0){
+ const all=snapshots();treeStart=offset%all.length;
+ $('pics').replaceChildren();
+ for(let i=0;i<Math.min(6,all.length);i++){
+  const n=(treeStart+i)%all.length,{src,cap}=all[n];let b=document.createElement('button'),img=new Image();
+  img.src=src;img.alt=cap||'Kỷ niệm '+(n+1);b.dataset.slot=n;b.append(img);b.onclick=()=>show(0,n);$('pics').append(b);
+  if(offset)animate(img,[{opacity:0,transform:'rotateY(95deg)'},{opacity:1,transform:'none'}],450,60*i)
+ }
+}
+function groupPhotos(){
+ reader=snapshots();groups=[];
+ for(let start=0;start<reader.length;){let left=reader.length-start,n=left===4?2:Math.min(3,left);groups.push({start,n});start+=n}
+}
+function findGroup(i){return Math.max(0,groups.findIndex(g=>i>=g.start&&i<g.start+g.n))}
+const themes=['diary','reel','postcard','fairy','instants','cocoa','reel','fairy'];
+const titles=['Chuyện đôi mình','Thước phim của tụi mình','Gửi cậu một ngày đông','Dưới những dây đèn','Một chút ngẫu hứng','Góc nhỏ ấm áp','Những ngày có cậu','Mình còn nhiều mùa sau'];
+function album(index=0,dir=1){
+ groupPhotos();spreadIndex=Math.max(0,Math.min(index,groups.length-1));
+ const {start,n}=groups[spreadIndex],theme=themes[spreadIndex],page=$('memories'),c=$('collage'),paper=page.querySelector('.paperGrid');
+ page.dataset.theme=theme;page.scrollTop=0;
+ c.replaceChildren();c.dataset.count=n;
+ paper.querySelector('h2').textContent=titles[spreadIndex];
+ $('albumLead').textContent=data.photos.length?'Chạm vào ảnh để đọc lời nhắn của tớ.':['Nếu mùa đông là một bức tranh, tớ sẽ vẽ hai đứa mình.','Những khoảnh khắc tớ muốn xem đi xem lại.','Ước gì mình đang ở đây.','Cậu là điều tớ ước dưới ánh đèn.'][spreadIndex]||'';
+ $('pageCount').textContent=(spreadIndex+1)+' / '+groups.length;
+ $('pageCount').hidden=groups.length===1;
+ $('previous').hidden=spreadIndex===0;
+ $('finish').textContent=spreadIndex===groups.length-1?'Xem điều ước':'Trang tiếp';
+ const pins=[...$('pics').children];
+ for(let k=0;k<n;k++){
+ const i=start+k,p=reader[i],b=photo(p,k);b.onclick=()=>zoom(i);b.querySelector('img').alt='Kỷ niệm '+(i+1);b.dataset.frame=String(i+1).padStart(2,'0');c.append(b)
+ }
+ paper.getAnimations().forEach(a=>a.cancel());
+ const effect=theme==='reel'?'translateX('+dir*90+'vw)':theme==='postcard'?'translateY(65vh) rotate(25deg)':theme==='fairy'?'translateY(-48vh)':theme==='instants'?'scale(.5) rotate(-20deg)':'perspective(1150px) rotateY('+dir*60+'deg) translateX(24%)';
+ animate(paper,[{transform:effect,opacity:.1},{transform:'none',opacity:1}],780);
+ [...c.children].forEach((b,j)=>{
+ const p=pins.find(el=>Number(el.dataset.slot)===j+start);
+ if(theme==='reel')animate(b,[{filter:'brightness(3) grayscale(1)',opacity:0},{filter:'brightness(1) grayscale(0)',opacity:1}],740,280+j*265);
+ else if(theme==='fairy')animate(b,[{transform:'rotate(48deg) translateY(-40vh)'},{transform:'rotate(-14deg)',offset:.68},{transform:'rotate(var(--turn))'}],1250,190+j*180);
+ else if(theme==='postcard')animate(b,[{opacity:0,transform:'rotateY(-95deg)'},{opacity:1,transform:'rotateY(0deg)'}],760,250+170*j);
+ else pasteDown(b,j,p)
+ })
+}
+function advance(dir){
+ if(mode!==0||spreadIndex+dir<0||spreadIndex+dir>=groups.length)return false;
+ album(spreadIndex+dir,dir);cue();return true
+}
+function closePhoto(){
+ $('lightbox').hidden=true;
+ if(findGroup(idx)!==spreadIndex)album(findGroup(idx))
+}
+
+
+
+
 function pasteDown(el,i,source){
  if(reduced)return;
  const b=el.getBoundingClientRect(),a=source?.getBoundingClientRect(),x=(a?a.x+a.width/2:innerWidth/2)-b.x-b.width/2,y=(a?a.y+a.height/2:innerHeight*.79)-b.y-b.height/2;
  animate(el,[{transform:'translate('+x+'px,'+y+'px) rotate(-24deg) scale(.25)',opacity:.1},{transform:'translate('+(x*.35)+'px,'+(y*.3-54)+'px) rotate('+(i%2?-12:13)+'deg) scale(1.13)',opacity:1,offset:.66},{transform:'rotate(var(--turn)) scale(.98)',offset:.92},{transform:'rotate(var(--turn)) scale(1)'}],980,190*i+230)
-}
-function album(){
- reader=snapshots();const c=$('collage');c.replaceChildren();c.dataset.count=reader.length;
- $('albumLead').textContent=data.photos.length?'Chạm vào từng tấm ảnh để đọc lời nhắn của tớ.':'Nếu mùa đông là một bức tranh, tớ sẽ vẽ hai đứa mình.';
- reader.forEach((p,i)=>c.append(photo(p,i)));
- animate($('memories').querySelector('.paperGrid'),[{transform:'perspective(1150px) rotateY(62deg) translateX(26%)',opacity:0},{transform:'none',opacity:1}],650);
- [...c.children].forEach((b,i)=>pasteDown(b,i,$('pics').children[i]))
 }
 function fly(html,width,height,frames,time,delay=0){
  const el=document.createElement('div');el.className='flying';el.style.width=width+'px';el.style.height=height+'px';if(typeof html==='string')el.innerHTML=html;else el.append(html);lineUp.append(el);const a=animate(el,frames,time,delay);if(a)a.onfinish=()=>el.remove();else el.remove()
@@ -396,11 +549,11 @@ function transition(from,m){
 function zoom(i,d=1){
 pauseStory();reader=snapshots();if(!reader.length)return;
 idx=(i+reader.length)%reader.length;
-let p=reader[idx];$('picture').src=p.src;$('caption').textContent=p.cap;$('lightbox').hidden=false;$('lightbox').scrollTop=0;
+$('photoProgress').textContent=(idx+1)+' / '+reader.length;let p=reader[idx];$('picture').src=p.src;$('caption').textContent=p.cap;$('lightbox').hidden=false;$('lightbox').scrollTop=0;
 $('prev').hidden=$('next').hidden=reader.length<2;
 animate($('print'),[{transform:'translateX('+d*55+'vw) rotate('+d*18+'deg) scale(.6)',opacity:.2},{transform:'none',opacity:1}],530)
 }
-$('allPics').onclick=()=>$('lightbox').hidden=true;
+$('allPics').onclick=closePhoto;
 $('prev').onclick=()=>zoom(idx-1,-1);$('next').onclick=()=>zoom(idx+1);
 function wish(i,dir=1){
 wi=(i+data.wishes.length)%data.wishes.length;$('wishText').textContent=data.wishes[wi];$('wishCount').textContent=(wi+1)+' / '+data.wishes.length;
@@ -418,7 +571,8 @@ let t=performance.now()+1470,s=Array.from(data.text);timer=setInterval(()=>{let 
 }
 $('skip').onclick=()=>{pauseStory();full()};
 function finale(){
-$('lastName').textContent=data.name+' ♡';$('lastLine').textContent=data.end;$('string').replaceChildren(...snapshots().slice(0,3).map((p,i)=>photo(p,i,true)));
+let shots=snapshots(),closing=shots.length<=3?shots:[shots[0],shots[Math.floor(shots.length/2)],shots[shots.length-1]];
+$('lastName').textContent=data.name+' ♡';$('lastLine').textContent=data.end;$('string').replaceChildren(...closing.map((p,i)=>photo(p,i,true)));
 animate($('lastPage').querySelector('h2'),[{opacity:0,transform:'scale(.5)'},{opacity:1,transform:'none'}],950,320);bursts()
 }
 function show(m,i){
@@ -435,17 +589,17 @@ const page=pages[m];page.scrollTop=0;
 if(was&&from!==m&&!reduced)transition(from,m);
 else if(!was)animate(book,[{clipPath:'circle(0% at 50% 83%)'},{clipPath:'circle(135% at 50% 83%)'}],720);
 page.style.pointerEvents='auto';
-if(m===0){album();if(i!==undefined)zoom(i)}
+if(m===0){groupPhotos();album(i!==undefined?findGroup(i):was&&from===1?groups.length-1:0);if(i!==undefined)zoom(i)}
 if(m===1)wish(0);
 if(m===2)letter();
 if(m===3)finale();cue();
 }
 $('tune').onclick=async()=>{await $('music').onclick();$('tune').textContent=sound.paused?'Bật nhạc':'Tắt nhạc'};
 $('home').onclick=()=>book.close();book.onclose=()=>{pauseStory();lineUp.replaceChildren();clearInterval(timer);token++;fireworks?.reset();$('lightbox').hidden=true;pages.forEach(p=>p.hidden=true)};
-book.oncancel=e=>{if(!$('lightbox').hidden){e.preventDefault();$('lightbox').hidden=true}};
-$('previous').onclick=()=>{pauseStory();show(Math.max(0,mode-1))};
-$('finish').onclick=()=>{if(mode<3)show(mode+1);else{book.close();if(document.body.classList.contains('view')){sound.pause();sound.currentTime=0;$('intro').hidden=false}else rot=0}};
-function shift(dir){pauseStory();if(!$('lightbox').hidden)zoom(idx+dir,dir);else if(mode===1&&data.wishes.length>1)wish(wi+dir,dir);else if(mode+dir>=0&&mode+dir<4)show(mode+dir)}
+book.oncancel=e=>{if(!$('lightbox').hidden){e.preventDefault();closePhoto()}};
+$('previous').onclick=()=>{pauseStory();if(!advance(-1))show(Math.max(0,mode-1))};
+$('finish').onclick=()=>{if(advance(1))return;if(mode<3)show(mode+1);else{book.close();if(document.body.classList.contains('view')){sound.pause();sound.currentTime=0;$('intro').hidden=false}else rot=0}};
+function shift(dir){pauseStory();if(!$('lightbox').hidden)zoom(idx+dir,dir);else if(advance(dir))return;else if(mode===1&&data.wishes.length>1)wish(wi+dir,dir);else if(mode+dir>=0&&mode+dir<4)show(mode+dir)}
 book.onkeydown=e=>{if(e.key==='ArrowRight')shift(1);if(e.key==='ArrowLeft')shift(-1)};
 let finger;book.ontouchstart=e=>finger=e.touches[0];book.ontouchend=e=>{if(!finger)return;let x=finger.clientX-e.changedTouches[0].clientX,y=finger.clientY-e.changedTouches[0].clientY;if(Math.abs(x)>60&&Math.abs(x)>Math.abs(y)*2)shift(Math.sign(x));finger=null};
 
@@ -513,7 +667,7 @@ else if(k===2){ctx.fillStyle='#dfad64';ctx.fillRect(x-3,y-s-3,6,6);let a=ctx.cre
 else if(ribbon.naturalWidth)ctx.drawImage(ribbon,x-s/2,y-s*.34,s,s*.76)}
 glow(ctx,0,-197,70);star(ctx,0,-197,32);ctx.restore();
 for(let [x,y,r] of snow)dot(ctx,x*width+sin(time/1300+y*20)*7,(y*height+(reduced?0:time*.009*r))%height,r,'#ffffffba');
-let n=data.photos.length;
+let n=$('pics').children.length;
 for(let [i,b] of [...$('pics').children].entries()){
 let level=n<=3?i:Math.floor(i/2),a=rot+(n<=3?[-.48,.62,-.56][i]:i%2?1:-.9),z=cos(a),r=65+level*39,s=Math.max(33,(z<-.4?53:74+z*10)*scale),x=cx+sin(a)*r*scale,y=cy+(-73+level*100+z*16)*scale;
 b.hidden=false;if(!b.hidden){b.style.zIndex=String(Math.round(1+z));b.style.width=s+'px';b.style.height=s*1.14+'px';b.style.transform='translate('+(x-s*.5)+'px,'+(y-s*.57)+'px) rotate('+(sin(a)*13)+'deg)';b.style.opacity=z<-.4?.68:1;b.style.left=b.style.top='0'}
@@ -521,6 +675,8 @@ b.hidden=false;if(!b.hidden){b.style.zIndex=String(Math.round(1+z));b.style.widt
 canvas.onpointerdown=e=>{drag=e.clientX;canvas.setPointerCapture(e.pointerId)};
 canvas.onpointermove=e=>{if(drag!=null){rot+=(e.clientX-drag)*.013;drag=e.clientX;paused=performance.now()+3500}};
 canvas.onpointerup=canvas.onpointercancel=()=>drag=null;
-receive();
+
+if(new URLSearchParams(location.search).get('demo')==='1'&&!location.hash)openDemo();else receive();
+setInterval(()=>{if(!document.hidden&&!book.open&&$('intro').hidden&&!reduced&&snapshots().length>6&&drag==null)pinTree(treeStart+6)},5750);
 new ResizeObserver(resize).observe($('scene'));resize();requestAnimationFrame(draw)
 </script></body></html>
