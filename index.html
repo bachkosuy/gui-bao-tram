@@ -195,15 +195,15 @@ body.view #intro{background:radial-gradient(ellipse at center,#fff7edf5,#ffd3def
 #memories #collage .photo img{height:auto;aspect-ratio:1;max-height:44dvh}
 #memories #collage .photo span{padding-inline:3px}
 #memories:not([data-theme=diary]) .paperGrid:before,#memories:not([data-theme=diary]) .paperGrid:after,#memories:not([data-theme=diary]) .bow{display:none}
-#memories:is([data-theme=reel],[data-theme=fairy],[data-theme=instants]) .paperGrid{background:none;box-shadow:none;padding-inline:0;color:#ffe6c7}
-#memories:is([data-theme=reel],[data-theme=fairy],[data-theme=instants]) :is(h2,#albumLead){color:inherit}
-#memories[data-theme=reel]{background:radial-gradient(ellipse at top,#784449,#321f29 48%,#140f1a);color:#ffdbad}
-#memories[data-theme=reel] #collage{position:relative;background:#161215;padding:30px 14px;box-shadow:0 14px 35px #0a05097a;transform:rotate(-2deg);border-radius:5px}
-#memories[data-theme=reel] #collage:before,#memories[data-theme=reel] #collage:after{content:"";position:absolute;left:1%;width:98%;height:10px;background:repeating-linear-gradient(90deg,#fff1d3 0 13px,transparent 13px 24px);top:9px}
-#memories[data-theme=reel] #collage:after{top:auto;bottom:9px}
-#memories[data-theme=reel] #collage .photo{padding:0;color:#ffdfa8;transform:none;translate:none;box-shadow:none;background:none}
-#memories[data-theme=reel] .photo:before{content:attr(data-frame);background:none;position:absolute;width:auto;height:auto;top:7px;left:8px;transform:none;animation:none;color:#fff;font:15px monospace;text-shadow:0 1px 4px black}
-#memories[data-theme=reel] .photo img{border-radius:4px}
+#memories:is([data-theme=tickets],[data-theme=fairy],[data-theme=instants]) .paperGrid{background:none;box-shadow:none;padding-inline:0;color:#ffe6c7}
+#memories:is([data-theme=tickets],[data-theme=fairy],[data-theme=instants]) :is(h2,#albumLead){color:inherit}
+#memories[data-theme=tickets]{background:radial-gradient(ellipse at top,#45766b,#153937 48%,#081d26);color:#ffdbad}
+#memories[data-theme=tickets] #collage{position:relative;background:#28514d;border:3px dashed #f7dfac;padding:30px 14px;box-shadow:0 14px 35px #0a05097a;transform:rotate(-2deg);border-radius:5px}
+
+#memories[data-theme=tickets] #collage:after{top:auto;bottom:9px}
+#memories[data-theme=tickets] #collage .photo{padding:0;color:#ffdfa8;transform:none;translate:none;box-shadow:none;background:none}
+#memories[data-theme=tickets] .photo:before{content:attr(data-frame);background:none;position:absolute;width:auto;height:auto;top:7px;left:8px;transform:none;animation:none;color:#fff;font:15px monospace;text-shadow:0 1px 4px black}
+#memories[data-theme=tickets] .photo img{border-radius:4px}
 #memories[data-theme=postcard]{background:repeating-linear-gradient(45deg,#c8e1df44 0 14px,transparent 14px 28px),#8bb7b3}
 #memories[data-theme=postcard] .paperGrid{background:linear-gradient(#fff6de,#fff8e8) padding-box,repeating-linear-gradient(-45deg,#a3474b 0 14px,#fff1d1 14px 24px,#457171 24px 38px,#fff1d1 38px 48px) border-box;border:10px solid transparent;transform:rotate(1deg)}
 #memories[data-theme=postcard] #collage[data-count="3"]{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:10px}
@@ -247,12 +247,12 @@ body.view #intro{background:radial-gradient(ellipse at center,#fff7edf5,#ffd3def
 #memories[data-theme=postcard] #collage[data-count="3"] .photo:first-child{width:85%;margin:auto;grid-row:auto}
 #memories[data-theme=postcard] #collage[data-count="3"] .photo:first-child img{max-height:22dvh}
 #memories[data-theme=postcard] #collage[data-count="3"] .photo:not(:first-child) img{max-height:11vh}
-#memories[data-theme=reel] #collage{flex-direction:column;padding:14px 24px;gap:8px;width:95%;max-width:394px}
-#memories[data-theme=reel] #collage .photo,#memories[data-theme=reel] #collage .photo:last-child{width:98%;display:grid;grid-template-columns:53% minmax(0,1fr);align-items:center}
-#memories[data-theme=reel] #collage .photo img{max-height:18dvh}
-#memories[data-theme=reel] #collage .photo span{white-space:normal;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical}
-#memories[data-theme=reel] #collage:before,#memories[data-theme=reel] #collage:after{inset:2% auto 2% 6px;width:9px;height:auto;background:repeating-linear-gradient(0deg,#ffe6c9 0 10px,transparent 10px 20px)}
-#memories[data-theme=reel] #collage:after{left:auto;right:6px}
+#memories[data-theme=tickets] #collage{flex-direction:column;padding:14px 24px;gap:8px;width:95%;max-width:394px}
+#memories[data-theme=tickets] #collage .photo,#memories[data-theme=tickets] #collage .photo:last-child{width:98%;display:grid;grid-template-columns:53% minmax(0,1fr);align-items:center}
+#memories[data-theme=tickets] #collage .photo img{max-height:18dvh}
+#memories[data-theme=tickets] #collage .photo span{white-space:normal;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical}
+#memories[data-theme=tickets] #collage:before,#memories[data-theme=tickets] #collage:after{inset:2% auto 2% 6px;width:9px;height:auto;background:repeating-linear-gradient(0deg,#ffe6c9 0 10px,transparent 10px 20px)}
+#memories[data-theme=tickets] #collage:after{left:auto;right:6px}
 #memories[data-theme=fairy] #collage{margin-top:48px;gap:34px 3%}
 #memories[data-theme=fairy] #collage .photo:last-child{margin-top:12px}
 #memories[data-theme=fairy] #collage[data-count="3"] .photo:last-child:after{left:-48%;top:-12px;width:195%;height:2px;box-shadow:none;z-index:-1;border-radius:0}
@@ -267,7 +267,7 @@ body.view #intro{background:radial-gradient(ellipse at center,#fff7edf5,#ffd3def
 <canvas id=tree></canvas>
 <div id=title><h2>Merry Christmas</h2><div id=dear></div></div>
 <div id=pics></div><div id=presents></div><p id=hint>Kéo để xoay cây thông · Chạm vào hộp quà</p>
-<button class="main" id="story">Mở cuốn lưu bút</button><div id=intro><h2 id=hello></h2><p>Tớ có một món quà nhỏ dành cho cậu.</p>
+<button class="main" id="story">Mở tập tranh</button><div id=intro><h2 id=hello></h2><p>Tớ có một món quà nhỏ dành cho cậu.</p>
 <button id=envelope aria-label="Mở phong thư"><svg viewBox="0 0 400 272"><defs><linearGradient id="paperTone" x2=".2" y2="1"><stop stop-color="#fff7e6"/><stop offset="1" stop-color="#f6ccbc"/></linearGradient><radialGradient id="wax"><stop stop-color="#d54c67"/><stop offset=".8" stop-color="#a82948"/><stop offset="1" stop-color="#cb4761"/></radialGradient></defs>
 <g transform="rotate(-4 200 136)"><rect x="18" y="24" width="364" height="224" rx="8" fill="#eab0ab"/><g class="invitation"><rect x="41" y="35" width="318" height="180" fill="#fffaf0" rx="5"/><rect x="51" y="44" width="298" height="162" stroke="#d49b75" fill="none"/><text x="200" y="84" font-family="Ink" font-size="27" fill="#ba4b61" text-anchor="middle">Merry Christmas</text><text class="noteName" x="200" y="127" text-anchor="middle" font-size="33" fill="#9e344e" font-family="Ink"></text></g><path fill="url(#paperTone)" d="M18 24 211 154 18 248M382 24 189 154 382 248"/><path fill="url(#paperTone)" stroke="#d69488" d="M18 248 190 115 Q200 107 210 115L382 248Z"/><g class="flap"><path fill="#b8676270" d="M18 24 193 174Q200 180 207 174L382 24"/><path fill="url(#paperTone)" stroke="#f8d7b2" d="M18 24 193 164Q200 170 207 164L382 24Z"/><path fill="none" stroke="#cb9369" d="M34 29 200 158 366 29"/></g><g class="seal"><circle cx="200" cy="150" r="32" fill="url(#wax)"/><circle cx="200" cy="150" r="26" stroke="#e88385" fill="none"/><path d="M200 164 Q174 147 189 139 Q195 136 200 144 Q205 136 211 139 Q226 147 200 164" fill="#ffe1a6"/></g></g></svg></button><button class=main id=begin>Mở quà nào</button></div>
 
@@ -276,11 +276,11 @@ body.view #intro{background:radial-gradient(ellipse at center,#fff7edf5,#ffd3def
 </section>
 
 </main>
-<dialog id="message" aria-label="Lưu bút Giáng sinh">
+<dialog id="message" aria-label="Thiệp Giáng sinh">
 <div class="tools"><button id="home">Cây thông</button><div id="storyBar"><button id="auto">Tự chạy</button><button id="tune" hidden>Nhạc</button></div></div>
 <section class="spread" id="memories" hidden>
 <div class="paperGrid"><div id="pageCount"></div>
-<div class="bow"></div><h2>Chuyện đôi mình</h2>
+<div class="bow"></div><h2>Một tối đi dạo</h2>
 <p id="albumLead">Chạm vào một tấm ảnh để đọc lời nhắn của tớ.</p>
 <div id="collage"></div>
 </div>
@@ -300,7 +300,7 @@ body.view #intro{background:radial-gradient(ellipse at center,#fff7edf5,#ffd3def
 <div class="stars"></div><div id="lastPage"><div id="string"></div><h2>Merry Christmas</h2><div id="lastName"></div><p id="lastLine"></p><div class="bow"></div></div>
 </section>
 <div id="actions"><button id="previous">Trang trước</button><button id="skip">Đọc ngay</button><button id="finish" class="main">Xem điều ước</button></div>
-<div id="lightbox" hidden><div id="print"><img id="picture" alt="Kỷ niệm của hai đứa"><div id="photoProgress"></div><p id="caption"></p></div><div class=row><button id="prev" aria-label="Ảnh trước">‹</button><button id="allPics">Xem cả trang</button><button id="next" aria-label="Ảnh sau">›</button></div></div>
+<div id="lightbox" hidden><div id="print"><img id="picture" alt="Ảnh trong thiệp"><div id="photoProgress"></div><p id="caption"></p></div><div class=row><button id="prev" aria-label="Ảnh trước">‹</button><button id="allPics">Xem cả trang</button><button id="next" aria-label="Ảnh sau">›</button></div></div>
 <div id="sequence" aria-hidden="true"></div></dialog>
 <script src="./confetti.min.js"></script>
 <script src="./three.min.js"></script><script>
@@ -369,12 +369,12 @@ document.querySelectorAll('.stars').forEach(el=>{for(let i=0;i<135;i++){let s=do
 function photo(p,i,small=false){
 let b=document.createElement(small?'div':'button'),img=new Image();
 b.className='photo';b.style.cssText='--turn:'+[-8,5,-5,6,-4,7][i]+'deg;--delay:'+(i*.19+.24)+'s;--fly:'+(i%2?60:-60)+'vw';
-img.src=p.src;img.alt='Kỷ niệm '+(i+1);b.append(img);
+img.src=p.src;img.alt='Album '+(i+1);b.append(img);
 if(!small){let tag=document.createElement('span');tag.textContent=p.cap||'♡';b.append(tag);b.onclick=()=>zoom(i)}
 return b
 }
 // Story timing and artwork
-const stampArt='<svg class="postmark" viewBox="0 0 124 124" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="62" cy="62" r="56" stroke-width="2"/><circle cx="62" cy="62" r="52"/><circle cx="62" cy="62" r="38"/><path id="arc" d="M18 64a44 44 0 0 1 88 0" stroke="none"/><path d="M4 62h15m86 0h15"/></g><text text-anchor="middle"><textPath href="#arc" startOffset="50%">NOËL À DEUX</textPath></text><text class="xx" x="62" y="61" text-anchor="middle">25.12</text><text class="heart" x="62" y="88" text-anchor="middle">♡</text></svg>';
+const stampArt='<svg class="postmark" viewBox="0 0 124 124" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="62" cy="62" r="56" stroke-width="2"/><circle cx="62" cy="62" r="52"/><circle cx="62" cy="62" r="38"/><path id="arc" d="M18 64a44 44 0 0 1 88 0" stroke="none"/><path d="M4 62h15m86 0h15"/></g><text text-anchor="middle"><textPath href="#arc" startOffset="50%">JOYEUX NOËL</textPath></text><text class="xx" x="62" y="61" text-anchor="middle">25.12</text><text class="heart" x="62" y="88" text-anchor="middle">♡</text></svg>';
 $('intro').insertAdjacentHTML('afterbegin',stampArt+'<svg class="threads" viewBox="0 0 210 210" aria-hidden="true"><g fill="none" stroke="#a64662" stroke-width="3"><path d="M6 184Q46 181 87 107Q108 61 151 29M59 146Q48 100 61 68M83 113Q129 121 160 95"/></g><g fill="#658674">'+Array.from({length:14},(_,i)=>'<ellipse cx="0" cy="0" rx="6" ry="21" transform="translate('+(34+8*i)+' '+(165-10*i)+') rotate('+(i%2?66:-15)+')"/>').join('')+'</g><g fill="#546f59"><ellipse cx="51" cy="81" rx="7" ry="23" transform="rotate(-20 51 81)"/><ellipse cx="156" cy="98" rx="26" ry="7" transform="rotate(-25 156 98)"/></g><g fill="#b63e5c"><circle cx="60" cy="117" r="10"/><circle cx="76" cy="128" r="9"/><circle cx="57" cy="136" r="9"/><circle cx="115" cy="80" r="9"/><circle cx="129" cy="69" r="8"/></g><g transform="translate(15,126) rotate(-23 50 35)">'+bow+'</g></svg>');
 for(const s of document.querySelectorAll('.stars')){
  for(let i=0;i<5;i++){const m=document.createElement('b');m.className='meteor';m.style.cssText='left:'+(28+i*20)+'%;top:'+(7+(i*17)%50)+'%;animation-delay:'+i*1.23+'s';s.append(m)}
@@ -411,7 +411,7 @@ function drawing(n){
  '<circle cx="255" cy="62" r="38" fill="#ffdda9"/><path d="M0 180L75 78L180 205L238 104L360 191V270H0" fill="#72547a"/><path fill="#fff6eb" d="M0 197Q82 142 177 193T360 161V270H0"/><rect x="111" y="126" width="132" height="80" fill="#9c3951"/><path d="M91 132L177 62L263 132" fill="#a04d59" stroke="#fff6df" stroke-width="10"/><g fill="#ffd58c"><rect x="128" y="148" width="30" height="32"/><rect x="196" y="147" width="27" height="59"/></g>',
  '<path d="M0 183Q80 139 180 178T360 149V270H0" fill="#fff3e4"/><g fill="#fff9ef"><circle cx="139" cy="156" r="57"/><circle cx="139" cy="85" r="41"/><circle cx="232" cy="163" r="48"/><circle cx="232" cy="99" r="35"/></g><path d="M97 108Q146 131 178 108M197 126Q234 145 266 122" fill="none" stroke="#b23658" stroke-width="14"/><g fill="#452d33"><circle cx="131" cy="79" r="4"/><circle cx="156" cy="79" r="4"/><circle cx="217" cy="94" r="4"/><circle cx="239" cy="94" r="4"/></g><path fill="#e18d38" d="M147 87L183 94L147 99M226 100L192 107L226 110"/><text x="173" y="47" font-size="42" fill="#be2c53">♥</text>'
  ][n];
- return {src:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" width="720" height="540"><rect width="360" height="270" fill="'+['#ecacb7','#463867','#90b5b6'][n]+'"/>'+snow+art+'</svg>'),cap:['Hai cốc ca cao','Một tối tháng Mười Hai','Tớ và cậu'][n]}
+ return {src:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" width="720" height="540"><rect width="360" height="270" fill="'+['#ecacb7','#463867','#90b5b6'][n]+'"/>'+snow+art+'</svg>'),cap:['Hai cốc ca cao','Một tối tháng Mười Hai','Một tối đầy sao'][n]}
 }
 const illustrated=[0,1,2].map(drawing);
 let spreadIndex=0,groups=[],collection=null,treeStart=0;
@@ -420,9 +420,9 @@ function loadArt(){
  if(artPromise)return artPromise;
  artPromise=(async()=>{
  const art=new Image();art.crossOrigin='anonymous';
- art.src=location.hostname==='bachkosuy.github.io'?'./winter.png':'https://bachkosuy.github.io/gui-bao-tram/winter.png';
+ art.src=location.hostname==='bachkosuy.github.io'?'./winter.png?v=6':'https://bachkosuy.github.io/gui-bao-tram/winter.png?v=6';
  await art.decode();
- const captions=['Rủ cậu đi ngắm đèn','Hai cốc ca cao','Tay cậu ấm ghê','Cười thêm một chút nhé','Chuyến tàu mùa đông','Cứ tựa vào vai tớ','Thêm một người bạn','Cả mùa đông bé xíu','Nắm tay tớ thật chặt','Để dành chỗ cho mèo','Một bí mật gói nơ','Điều ước của tớ'];
+ const captions=['Đi ngắm đèn nhé?','Ca cao thêm kẹo','Bánh gừng mới nướng','Chụp một góc phố','Đi tàu ngắm tuyết','Ghé một tiệm sách','Đắp người tuyết','Lắc nhẹ là tuyết rơi','Bài nào cậu hay nghe?','Một bé mèo gửi lời chào','Một món quà bé xíu','Cậu ước gì nào?'];
  const tile=document.createElement('canvas');tile.width=tile.height=354;let g=tile.getContext('2d');
  collection=captions.map((cap,i)=>{g.drawImage(art,Math.round(i%4*art.naturalWidth/4)+4,Math.round(Math.floor(i/4)*art.naturalHeight/3)+4,art.naturalWidth/4-8,art.naturalHeight/3-8,0,0,354,354);return {src:tile.toDataURL('image/jpeg',.94),cap}});
  return collection
@@ -444,7 +444,7 @@ function snapshots(){
 async function openDemo(){
  $('begin').disabled=true;$('begin').textContent='Đang mở album…';
  await loadArt();
- data={name:'cậu',from:'Tớ',photos:[],text:'Có những ngày tớ chỉ muốn đi một vòng thật xa với cậu. Cũng có những hôm, ngồi cạnh nhau bên hai cốc ca cao là đủ.\n\nMùa đông này, cậu chọn điểm đến nhé. Tớ chọn người đi cùng rồi. ♡',wishes:['Mong năm sau mình vẫn rủ nhau đi ngắm đèn.','Mong có một chuyến tàu đưa hai đứa đến nơi có tuyết.','Và mong lúc quay lại, tớ vẫn thấy cậu cười.'],end:'Giáng sinh ấm áp nhé, cậu. Hẹn cậu ở buổi đi chơi tiếp theo!'};
+ data={name:'cậu',from:'Tớ',photos:[],text:"Tớ định chỉ nhắn cậu một câu “Giáng sinh vui vẻ” thôi. Rồi tớ nghĩ, nếu gói được lời chúc vào một hộp quà thì chắc vui hơn một chút.\n\nTớ rất vui vì có dịp làm quen với cậu. Hôm nào cậu rảnh, mình đi uống ca cao nhé? Tớ muốn nghe cậu kể thêm về những điều cậu thích.",wishes:['Mong cậu có một tối thật vui.','Mong điều cậu đang chờ sớm thành hiện thực.','Mong tớ có dịp mời cậu một ly ca cao.'],end:'Chúc cậu một mùa Giáng sinh thật ấm áp!'};
  update();$('begin').disabled=false;$('begin').textContent='Mở quà nào'
 }
 function pinTree(offset=0){
@@ -452,7 +452,7 @@ function pinTree(offset=0){
  $('pics').replaceChildren();
  for(let i=0;i<Math.min(6,all.length);i++){
   const n=(treeStart+i)%all.length,{src,cap}=all[n];let b=document.createElement('button'),img=new Image();
-  img.src=src;img.alt=cap||'Kỷ niệm '+(n+1);b.dataset.slot=n;b.append(img);b.onclick=()=>show(0,n);$('pics').append(b);
+  img.src=src;img.alt=cap||'Album '+(n+1);b.dataset.slot=n;b.append(img);b.onclick=()=>show(0,n);$('pics').append(b);
   if(offset)animate(img,[{opacity:0,transform:'rotateY(95deg)'},{opacity:1,transform:'none'}],450,60*i)
  }
 }
@@ -461,29 +461,29 @@ function groupPhotos(){
  for(let start=0;start<reader.length;){let left=reader.length-start,n=left===4?2:Math.min(3,left);groups.push({start,n});start+=n}
 }
 function findGroup(i){return Math.max(0,groups.findIndex(g=>i>=g.start&&i<g.start+g.n))}
-const themes=['diary','reel','postcard','fairy','instants','cocoa','reel','fairy'];
-const titles=['Chuyện đôi mình','Thước phim của tụi mình','Gửi cậu một ngày đông','Dưới những dây đèn','Một chút ngẫu hứng','Góc nhỏ ấm áp','Những ngày có cậu','Mình còn nhiều mùa sau'];
+const themes=['diary','tickets','postcard','fairy','instants','cocoa','tickets','fairy'];
+const titles=['Một tối đi dạo','Nếu được chọn…','Tớ tò mò một chút','Một bất ngờ nhỏ','Đi trốn một chiều','Góc nhỏ ấm áp','Tháng Mười Hai','Một điều gửi cậu'];
 function album(index=0,dir=1){
  groupPhotos();spreadIndex=Math.max(0,Math.min(index,groups.length-1));
  const {start,n}=groups[spreadIndex],theme=themes[spreadIndex],page=$('memories'),c=$('collage'),paper=page.querySelector('.paperGrid');
  page.dataset.theme=theme;page.scrollTop=0;
  c.replaceChildren();c.dataset.count=n;
  paper.querySelector('h2').textContent=titles[spreadIndex];
- $('albumLead').textContent=data.photos.length?'Chạm vào ảnh để đọc lời nhắn của tớ.':['Nếu mùa đông là một bức tranh, tớ sẽ vẽ hai đứa mình.','Những khoảnh khắc tớ muốn xem đi xem lại.','Ước gì mình đang ở đây.','Cậu là điều tớ ước dưới ánh đèn.'][spreadIndex]||'';
+ $('albumLead').textContent=data.photos.length?'Chạm vào ảnh để đọc lời nhắn của tớ.':['Tớ muốn rủ cậu đi ngắm đèn, rồi ghé đâu đó ăn chút gì ngon.','Cậu sẽ mang máy ảnh đến một nơi thật xa hay ghé tiệm sách gần nhà?','Nếu có tuyết rơi, cậu muốn nghe bài gì?','Có một bạn nhỏ cũng muốn chúc cậu Giáng sinh vui vẻ.'][spreadIndex]||'';
  $('pageCount').textContent=(spreadIndex+1)+' / '+groups.length;
  $('pageCount').hidden=groups.length===1;
  $('previous').hidden=spreadIndex===0;
  $('finish').textContent=spreadIndex===groups.length-1?'Xem điều ước':'Trang tiếp';
  const pins=[...$('pics').children];
  for(let k=0;k<n;k++){
- const i=start+k,p=reader[i],b=photo(p,k);b.onclick=()=>zoom(i);b.querySelector('img').alt='Kỷ niệm '+(i+1);b.dataset.frame=String(i+1).padStart(2,'0');c.append(b)
+ const i=start+k,p=reader[i],b=photo(p,k);b.onclick=()=>zoom(i);b.querySelector('img').alt='Album '+(i+1);b.dataset.frame=String(i+1).padStart(2,'0');c.append(b)
  }
  paper.getAnimations().forEach(a=>a.cancel());
- const effect=theme==='reel'?'translateX('+dir*90+'vw)':theme==='postcard'?'translateY(65vh) rotate(25deg)':theme==='fairy'?'translateY(-48vh)':theme==='instants'?'scale(.5) rotate(-20deg)':'perspective(1150px) rotateY('+dir*60+'deg) translateX(24%)';
+ const effect=theme==='tickets'?'translateX('+dir*90+'vw)':theme==='postcard'?'translateY(65vh) rotate(25deg)':theme==='fairy'?'translateY(-48vh)':theme==='instants'?'scale(.5) rotate(-20deg)':'perspective(1150px) rotateY('+dir*60+'deg) translateX(24%)';
  animate(paper,[{transform:effect,opacity:.1},{transform:'none',opacity:1}],780);
  [...c.children].forEach((b,j)=>{
  const p=pins.find(el=>Number(el.dataset.slot)===j+start);
- if(theme==='reel')animate(b,[{filter:'brightness(3) grayscale(1)',opacity:0},{filter:'brightness(1) grayscale(0)',opacity:1}],740,280+j*265);
+ if(theme==='tickets')animate(b,[{transform:'translateY(-45vh) rotate(20deg)',opacity:0},{transform:'translateY(5px) rotate(-3deg)',opacity:1,offset:.78},{transform:'none'}],820,280+j*220);
  else if(theme==='fairy')animate(b,[{transform:'rotate(48deg) translateY(-40vh)'},{transform:'rotate(-14deg)',offset:.68},{transform:'rotate(var(--turn))'}],1250,190+j*180);
  else if(theme==='postcard')animate(b,[{opacity:0,transform:'rotateY(-95deg)'},{opacity:1,transform:'rotateY(0deg)'}],760,250+170*j);
  else pasteDown(b,j,p)
@@ -606,7 +606,7 @@ let finger;book.ontouchstart=e=>finger=e.touches[0];book.ontouchend=e=>{if(!fing
 const palette=[['#f8c4cf','#db8298','#af345b'],['#e55c7e','#9a284a','#ffe1a0'],['#fff2cf','#eabf97','#d25378']];
 for(let i=0;i<3;i++){
 let b=document.createElement('button'),[f,d,r]=palette[i];
-b.innerHTML='<svg overflow="visible" viewBox="0 0 120 108"><defs><linearGradient id="box'+i+'"><stop stop-color="'+d+'"/><stop offset=".25" stop-color="'+f+'"/><stop offset=".8" stop-color="'+f+'"/><stop offset="1" stop-color="'+d+'"/></linearGradient></defs><rect x="13" y="48" width="94" height="55" rx="5" fill="url(#box'+i+')"/><path fill="'+r+'" d="M51 48H69V103H51z"/><path fill="#77224333" d="M13 49H107V61H13z"/><g class="lid"><rect x="7" y="35" width="106" height="21" rx="4" fill="url(#box'+i+')"/><path fill="'+r+'" d="M50 35H70V56H50z"/><g transform="translate(11,2) scale(.98,.94)">'+bow.replaceAll('#c64b6b',r).replaceAll('#eb8494',r)+'</g></g></svg>'+['Kỷ niệm','Điều ước','Thư tay'][i];
+b.innerHTML='<svg overflow="visible" viewBox="0 0 120 108"><defs><linearGradient id="box'+i+'"><stop stop-color="'+d+'"/><stop offset=".25" stop-color="'+f+'"/><stop offset=".8" stop-color="'+f+'"/><stop offset="1" stop-color="'+d+'"/></linearGradient></defs><rect x="13" y="48" width="94" height="55" rx="5" fill="url(#box'+i+')"/><path fill="'+r+'" d="M51 48H69V103H51z"/><path fill="#77224333" d="M13 49H107V61H13z"/><g class="lid"><rect x="7" y="35" width="106" height="21" rx="4" fill="url(#box'+i+')"/><path fill="'+r+'" d="M50 35H70V56H50z"/><g transform="translate(11,2) scale(.98,.94)">'+bow.replaceAll('#c64b6b',r).replaceAll('#eb8494',r)+'</g></g></svg>'+['Album','Điều ước','Thư tay'][i];
 b.onclick=()=>{const g=++generation;b.classList.add('opening');let rect=b.getBoundingClientRect();shoot((rect.left+rect.width/2)/innerWidth,rect.top/innerHeight,36);setTimeout(()=>{b.classList.remove('opening');if(g===generation&&!$('message').open)show(i)},reduced?0:390)};$('presents').append(b)
 }
 
